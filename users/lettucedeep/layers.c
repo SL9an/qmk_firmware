@@ -8,4 +8,5 @@ enum layers {
     _NAV,
     _MEDIA,
     _RGB,
+    _GAMING,
 };

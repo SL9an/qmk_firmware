@@ -74,6 +74,9 @@ static void render_status(void) {
         case _RGB:
             oled_write_P(PSTR("RGB"), false);
             break;
+        case _GAMING:
+            oled_write_P(PSTR("GAMING"), false);
+            break;
        default:
            oled_write_P(PSTR("undefined"), false);
            break;
